@@ -1,0 +1,8 @@
+Metric,Value
+Number of Clusters,4.0
+Silhouette Score,0.3230228323074742
+Davies-Bouldin Index,0.8393114805507789
+Calinski-Harabasz Score,12.70928161958451
+Inertia,28.221286671279767
+PCA Explained Variance (%),75.88798152289034
+Mean Adjusted Rand Index,1.0
